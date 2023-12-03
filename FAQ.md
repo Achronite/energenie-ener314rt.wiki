@@ -26,6 +26,7 @@ If you find any code issues, report them in the Issues section.
 This node module accesses to add-on ENER314-RT card using the SPI interface on the raspberry pi.  It has two ways of doing this.
 1) Via the software SPI driver written by @whaleygeek for the original pyenergenie code.
 2) Using the linux hardware based SPI driver known as spidev.
+
 It is strongly recommended that you use the hardware based driver.
 
 The application attempts to open spidev on start-up, if it has not been enabled it falls back to using the software driver. The hardware SPI driver is enabled using `sudo raspi-config` choosing Interface Options and SPI. Do this whilst this software is not running. The driver in use is reported within the log on startup.
