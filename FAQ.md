@@ -37,7 +37,7 @@ NOTE: The software SPI driver no longer works on the raspberry pi 5.
 
 This error means that the board cannot be found using the SPI interface using either of the two methods above.  It could be faulty hardware or an issue with your install.  Try re-enabling the hardware SPI driver using `sudo raspi-config` and rebooting first.
 
-### rpi-update error
+## rpi-update error
 Sometimes running `rpi-update` can cause an [issue](https://github.com/Achronite/mqtt-energenie-ener314rt/issues/59) with spidev.
 
 It can be fixed by running:
